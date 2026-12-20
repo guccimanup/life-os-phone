@@ -1,0 +1,10 @@
+{
+  "name": "話して記録",
+  "short_name": "話して記録",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f3d2e",
+  "theme_color": "#0f3d2e",
+  "lang": "ja",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
